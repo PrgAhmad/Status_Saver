@@ -1,0 +1,1 @@
+C:\Users\Admin\Desktop\Flutter Apps\status_saver\build\app\intermediates\cxx\RelWithDebInfo\4j235n3e\obj\arm64-v8a

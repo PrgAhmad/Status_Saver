@@ -1,0 +1,2 @@
+C:/Users/Admin/Desktop/Flutter Apps/status_saver/android/app/.cxx/RelWithDebInfo/4j235n3e/x86/CMakeFiles/edit_cache.dir
+C:/Users/Admin/Desktop/Flutter Apps/status_saver/android/app/.cxx/RelWithDebInfo/4j235n3e/x86/CMakeFiles/rebuild_cache.dir
